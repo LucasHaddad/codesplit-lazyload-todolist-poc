@@ -1,0 +1,17 @@
+.wrapper {
+  display: grid;
+  gap: 14px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.table th,
+.table td {
+  padding: 10px;
+  border: 1px solid #dfdfdf;
+  text-align: left;
+}

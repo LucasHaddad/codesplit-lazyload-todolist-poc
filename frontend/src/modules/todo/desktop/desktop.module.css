@@ -1,0 +1,25 @@
+.wrapper {
+  display: grid;
+  gap: 14px;
+}
+
+.inputRow {
+  display: flex;
+  gap: 8px;
+}
+
+.todoRow {
+  display: grid;
+  grid-template-columns: auto 1fr auto auto;
+  gap: 10px;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid #d9d9d9;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
